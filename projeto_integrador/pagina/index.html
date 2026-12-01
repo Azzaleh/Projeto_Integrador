@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central de Utilidades</title>
+  <link rel="stylesheet" href="../estilo/style.css">
+  <script src="../scripts/script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">▦</span> Central de Utilidades</div>
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">SIMPLES • PRÁTICO • ÚTIL</span>
+        <h1>Central de <span>Utilidades</span></h1>
+        <p>Ferramentas simples e práticas para resolver situações do dia a dia.</p>
+        <a class="hero-link" href="#ferramentas">Explorar ferramentas ↓</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="calculator">▦<span>+</span><span>−</span><span>×</span><span>÷</span></div>
+        <div class="coin coin1">R$</div><div class="coin coin2">R$</div>
+        <div class="bars"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+
+    <section id="ferramentas" class="tools-section">
+      <div class="section-heading">
+        <div><span class="eyebrow">O QUE VOCÊ PRECISA?</span><h2>Ferramentas disponíveis</h2></div>
+        <p>Escolha uma ferramenta, preencha os campos e veja o resultado.</p>
+      </div>
+      <div class="tool-grid">
+        <article class="tool-card blue" id="desconto">
+          <div class="tool-title"><div class="icon">%</div><div><h3>Calculadora de Descontos</h3><p>Descubra quanto você economiza em uma compra.</p></div></div>
+          <form id="discountForm" class="tool-form">
+            <label>Preço original (R$)<input id="discountPrice" type="number" min="0.01" step="0.01" placeholder="Ex.: 200,00" required></label>
+            <label>Desconto (%)<input id="discountPercent" type="number" min="0" max="100" step="0.01" placeholder="Ex.: 15" required></label>
+            <button type="submit">Calcular desconto</button>
+          </form>
+          <div class="result" id="discountResult" aria-live="polite">O resultado aparecerá aqui.</div>
+        </article>
+
+        <article class="tool-card green" id="parcelas">
+          <div class="tool-title"><div class="icon">▣</div><div><h3>Calculadora de Parcelas</h3><p>Calcule o valor de parcelas sem juros.</p></div></div>
+          <form id="installmentForm" class="tool-form">
+            <label>Valor total da compra (R$)<input id="purchaseTotal" type="number" min="0.01" step="0.01" placeholder="Ex.: 1.200,00" required></label>
+            <label>Quantidade de parcelas<input id="installments" type="number" min="1" step="1" placeholder="Ex.: 6" required></label>
+            <button type="submit">Calcular parcelas</button>
+          </form>
+          <div class="result" id="installmentResult" aria-live="polite">O resultado aparecerá aqui.</div>
+        </article>
+
+        <article class="tool-card purple" id="investimento">
+          <div class="tool-title"><div class="icon">▥</div><div><h3>Simulador de Investimentos</h3><p>Veja uma estimativa do seu investimento no tempo.</p></div></div>
+          <form id="investmentForm" class="tool-form two-col">
+            <label>Investimento inicial (R$)<input id="initialInvestment" type="number" min="0" step="0.01" placeholder="Ex.: 1.000" required></label>
+            <label>Aporte mensal (R$)<input id="monthlyContribution" type="number" min="0" step="0.01" placeholder="Ex.: 200" required></label>
+            <label>Taxa mensal (%)<input id="monthlyRate" type="number" min="0" step="0.01" placeholder="Ex.: 1" required></label>
+            <label>Período (meses)<input id="investmentMonths" type="number" min="1" step="1" placeholder="Ex.: 12" required></label>
+            <button type="submit" class="wide">Simular investimento</button>
+          </form>
+          <div class="result" id="investmentResult" aria-live="polite">O resultado aparecerá aqui.</div>
+        </article>
+
+        <article class="tool-card orange" id="despesas">
+          <div class="tool-title"><div class="icon">♧</div><div><h3>Divisor de Despesas</h3><p>Descubra quanto cada pessoa deve pagar.</p></div></div>
+          <form id="expenseForm" class="tool-form expense-entry">
+            <label>Descrição<input id="expenseDescription" type="text" maxlength="50" placeholder="Ex.: Mercado" required></label>
+            <label>Valor (R$)<input id="expenseValue" type="number" min="0.01" step="0.01" placeholder="Ex.: 80,00" required></label>
+            <button type="submit">Adicionar</button>
+          </form>
+          <div class="expense-list-wrap"><h4>Despesas adicionadas</h4><ul id="expenseList" class="expense-list"><li class="empty">Nenhuma despesa cadastrada.</li></ul></div>
+          <form id="splitForm" class="tool-form split-form">
+            <label>Quantidade de pessoas<input id="peopleCount" type="number" min="1" step="1" value="2" required></label>
+            <button type="submit">Dividir despesas</button>
+          </form>
+          <div class="result" id="expenseResult" aria-live="polite">Adicione despesas para começar.</div>
+        </article>
+      </div>
+    </section>
+    <section class="about" id="sobre"><div class="about-mark">✦</div><div><h2>Sobre o projeto</h2><p>Projeto Integrador de Programação Web I. A Central de Utilidades reúne cálculos cotidianos em uma página web, usando HTML, CSS e JavaScript.</p></div></section>
+  </main>
+  <footer>© 2026 — Central de Utilidades <span>Projeto Integrador • Programação Web I</span></footer>
+</body>
+</html>
